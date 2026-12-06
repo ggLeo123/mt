@@ -1,0 +1,6 @@
+[project]
+name = "ezsp"
+version = "0.1.0"
+description = "ЕЗСП 3.0 — Рождественский пост"
+requires-python = ">=3.11"
+dependencies = ["flet>=0.86.0"]
